@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 100 0 0;
+    --foreground: 15 0 0;
+    --card: 98 0 0;
+    --card-foreground: 15 0 0;
+    --popover: 100 0 0;
+    --popover-foreground: 15 0 0;
+    --primary: 56 0.21 35;
+    --primary-foreground: 100 0 0;
+    --secondary: 96 0.005 0;
+    --secondary-foreground: 20 0 0;
+    --muted: 95 0.005 0;
+    --muted-foreground: 55 0.01 0;
+    --accent: 56 0.21 35;
+    --accent-foreground: 100 0 0;
+    --destructive: 50 0.22 25;
+    --destructive-foreground: 100 0 0;
+    --border: 90 0.005 0;
+    --input: 90 0.005 0;
+    --ring: 56 0.21 35;
+    --radius: 0px;
+    --chart-1: 56 0.21 35;
+    --chart-2: 70 0.15 160;
+    --chart-3: 60 0.18 220;
+    --chart-4: 75 0.12 60;
+    --chart-5: 50 0.2 300;
+    --sidebar: 15 0.005 0;
+    --sidebar-foreground: 90 0 0;
+    --sidebar-primary: 56 0.21 35;
+    --sidebar-primary-foreground: 100 0 0;
+    --sidebar-accent: 20 0.005 0;
+    --sidebar-accent-foreground: 90 0 0;
+    --sidebar-border: 25 0.005 0;
+    --sidebar-ring: 56 0.21 35;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    font-family: "DM Sans", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Poppins", sans-serif;
+  }
+}
+
+@layer utilities {
+  .section-label {
+    @apply text-xs font-body font-medium tracking-[0.2em] uppercase;
+    color: #e05534;
+  }
+
+  .btn-brand {
+    @apply px-8 py-4 font-body font-medium text-white transition-all duration-300;
+    background-color: #e05534;
+  }
+  .btn-brand:hover {
+    background-color: #c94422;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(224, 85, 52, 0.35);
+  }
+
+  .btn-outline-white {
+    @apply px-8 py-4 font-body font-medium text-white border-2 border-white transition-all duration-300;
+    background-color: transparent;
+  }
+  .btn-outline-white:hover {
+    @apply bg-white;
+    color: #000;
+    transform: translateY(-2px);
+  }
+
+  .btn-outline-brand {
+    @apply px-8 py-4 font-body font-medium transition-all duration-300;
+    color: #e05534;
+    border: 2px solid #e05534;
+    background-color: transparent;
+  }
+  .btn-outline-brand:hover {
+    background-color: #e05534;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(224, 85, 52, 0.35);
+  }
+
+  .btn-dark {
+    @apply px-8 py-4 font-body font-medium text-white transition-all duration-300;
+    background-color: #000;
+    border: 2px solid #000;
+  }
+  .btn-dark:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  }
+
+  .card-dark {
+    @apply border border-gray-800 transition-all duration-300;
+    background-color: #111;
+  }
+  .card-dark:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    border-color: #e05534;
+  }
+
+  .card-light {
+    @apply border border-gray-200 bg-white transition-all duration-300;
+  }
+  .card-light:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+    border-color: #e05534;
+  }
+}
